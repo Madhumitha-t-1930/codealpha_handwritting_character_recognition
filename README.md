@@ -22,6 +22,7 @@ To develop a simple and efficient system for recognizing handwritten characters 
 
 ## Task
 CodeAlpha Internship - Task 2
-
+Author
+madhumitha
 ## Conclusion
 The project demonstrates how Machine Learning can be used to recognize handwritten characters from images.
